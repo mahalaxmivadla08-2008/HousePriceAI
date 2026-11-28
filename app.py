@@ -18,8 +18,8 @@ st.set_page_config(
 # LOAD MODEL AND DATA
 # ==========================================
 
-MODEL_PATH = Path("results/house_price_model.pkl")
-DATA_PATH = Path("data/processed/ames_housing_cleaned.csv")
+MODEL_PATH = Path("house_price_model.pkl")
+DATA_PATH = Path("ames_housing_cleaned.csv")
 
 @st.cache_resource
 def load_model():
